@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qe1j0a2l\main.py", line 12, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qe1j0a2l\main.py", line 3, in index_of_k
+    for i in range(0, arr[i]):
+                          ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qpmgri16\main.py", line 12, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qpmgri16\main.py", line 3, in index_of_k
+    for i in range(0, arr[i]):
+                          ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mm62mjf0\main.py", line 12, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mm62mjf0\main.py", line 3, in index_of_k
+    for i in range(0, arr[i]):
+                          ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-11z1w4sz\main.py", line 12, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-11z1w4sz\main.py", line 3, in index_of_k
+    for i in range(0, arr[i]):
+                          ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jhj27he_\main.py", line 12, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jhj27he_\main.py", line 3, in index_of_k
+    for i in range(0, arr[i]):
+                          ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2z4psb6s\main.py", line 12, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2z4psb6s\main.py", line 3, in index_of_k
+    for i in range(0, arr[i]):
+                          ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value

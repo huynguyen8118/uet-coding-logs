@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-13zfmtv9\main.py", line 5
+    elif a = 4:
+         ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kl21nwqb\main.py", line 5
+    elif a = 4:
+         ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ke832h6d\main.py", line 5
+    elif a = 4:
+         ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-00mqjaob\main.py", line 5
+    elif a = 4:
+         ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ur6vulfp\main.py", line 5
+    elif a = 4:
+         ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4m24ruj_\main.py", line 5
+    elif a = 4:
+         ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pse44fw5\main.py", line 5
+    elif a = 4:
+         ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-f7mk3192\main.py", line 5
+    elif a = 4:
+         ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4rgerka1\main.py", line 5
+    elif a = 4:
+         ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-abelaslk\main.py", line 5
+    elif a = 4:
+         ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

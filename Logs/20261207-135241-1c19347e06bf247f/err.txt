@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-66qcl4bk\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-66qcl4bk\main.py", line 4, in index_of_k
+    for i in range(0, arr[i]):
+                      ~~~^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y1ijszah\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y1ijszah\main.py", line 4, in index_of_k
+    for i in range(0, arr[i]):
+                      ~~~^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-oz26nfbw\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-oz26nfbw\main.py", line 4, in index_of_k
+    for i in range(0, arr[i]):
+                      ~~~^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tbfzpiyg\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tbfzpiyg\main.py", line 4, in index_of_k
+    for i in range(0, arr[i]):
+                      ~~~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ef3lftw3\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ef3lftw3\main.py", line 4, in index_of_k
+    for i in range(0, arr[i]):
+                      ~~~^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t6dlz13q\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+           ~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t6dlz13q\main.py", line 4, in index_of_k
+    for i in range(0, arr[i]):
+                      ~~~^^^
+IndexError: list index out of range

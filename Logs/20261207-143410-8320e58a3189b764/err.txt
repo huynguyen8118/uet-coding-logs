@@ -1,0 +1,9 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o9pkmuh7\main.py", line 11, in <module>
+    print(fib(n))
+          ~~~^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o9pkmuh7\main.py", line 8, in fib
+    return c
+           ^
+UnboundLocalError: cannot access local variable 'c' where it is not associated with a value

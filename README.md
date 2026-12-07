@@ -1,1 +1,0 @@
-# uet-coding-logs
